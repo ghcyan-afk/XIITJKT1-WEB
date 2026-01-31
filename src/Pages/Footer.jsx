@@ -27,7 +27,7 @@ const Footer = () => {
 							</ul>
 						</div>
 						<div className="">
-							<h2 class="mb-4 text-sm font-semibold uppercase text-white">FOLLOw</h2>
+							<h2 class="mb-4 text-sm font-semibold uppercase text-white">FOLLOW</h2>
 							<ul class="text-gray-400 dark:text-gray-400 font-medium">
 								<li class="mb-2">
 									<a href="https://www.instagram.com/hkii_333?igsh=MTlxemZjdG0xZTJ2YQ%3D%3D&utm_source=qr" class="hover:underline ">
